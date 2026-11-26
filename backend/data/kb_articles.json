@@ -1,0 +1,17 @@
+[
+  {
+    "doc_id": "KB-101",
+    "title": "Duplicate Payment & Refund SLA",
+    "body": "Duplicate charges are verified within 24 hours and refunded to the original payment method within 5 to 7 business days."
+  },
+  {
+    "doc_id": "KB-102",
+    "title": "Account Lockout & 2FA Recovery",
+    "body": "If a customer is locked out after failed OTP attempts, verify account ownership without storing secrets and trigger a temporary reset link."
+  },
+  {
+    "doc_id": "KB-103",
+    "title": "Webhook Delivery Retries & 5xx Errors",
+    "body": "Outbound webhooks retry with exponential backoff up to 5 attempts. Check signature headers and endpoint availability if 5xx persists."
+  }
+]
